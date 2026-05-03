@@ -119,6 +119,46 @@ This page lists the v1 content target. Names are provisional.
 | RES_ACCESS | Route Access | logistics | movement and trade |
 | RES_INFLUENCE | Diplomatic Influence | political | treaties and claims |
 
+## Market Instruments
+
+| ID | Name | Use |
+|---|---|---|
+| MKT_SPOT_COMMODITY | Spot Commodity Order | buy or sell physical stored resources |
+| MKT_FREIGHT | Freight Contract | move goods through civilian route capacity |
+| MKT_INSURANCE | Insurance Contract | cover delivery loss, seizure, spoilage, or default |
+| MKT_FUTURE | Futures Contract | lock future delivery or price |
+| MKT_DEBT | Debt Instrument | borrow or lend empire currency |
+| MKT_RESERVE_CALL | Reserve Call | emergency request for stored goods |
+| MKT_OTC | OTC Contract | private bilateral resource or finance deal |
+| MKT_FX_ORDER | FX Order | exchange empire currencies |
+
+## Market Fee Types
+
+| ID | Name | Recipient |
+|---|---|---|
+| FEE_BROKER | Broker Fee | exchange operator or host |
+| FEE_SALES_TAX | Sales Tax | selling jurisdiction |
+| FEE_TARIFF | Tariff | border or treaty authority |
+| FEE_TOLL | Route Toll | route owner |
+| FEE_FREIGHT | Freight Fee | carrier |
+| FEE_INSURANCE | Insurance Premium | insurer |
+| FEE_FX_SPREAD | FX Spread | currency market maker |
+| FEE_AUDIT | Audit Fee | exchange court or regulator |
+| FEE_EMERGENCY | Emergency Surcharge | reserve owner or carrier |
+
+## Market Contract Types
+
+| ID | Name | Risk |
+|---|---|---|
+| CTR_ORIGIN_PICKUP | Origin Pickup | buyer must move goods after clearing |
+| CTR_DELIVERED_HUB | Delivered To Hub | seller or carrier bears route risk to hub |
+| CTR_DELIVERED_REGION | Delivered To Region | seller or carrier bears extended delivery risk |
+| CTR_COVERT_SUPPLY | Covert Supply | discovery can trigger sanctions or scandal |
+| CTR_LONG_TERM_SUPPLY | Long-Term Supply | dependency and default risk |
+| CTR_CURRENCY_SWAP | Currency Swap | FX and counterparty risk |
+| CTR_EMERGENCY_AUCTION | Emergency Auction | high price and legitimacy pressure |
+| CTR_RESERVE_RELEASE | Reserve Release | weakens future crisis resilience |
+
 ## Space Phenomena
 
 | ID | Name | Gameplay |
@@ -201,4 +241,9 @@ This page lists the v1 content target. Names are provisional.
 | SHK_COLONY_SECESSION | Colony Secession | planets | autonomy, reintegration |
 | SHK_AI_AWAKENING | Machine Personhood | species politics | rights, ban, compromise |
 | SHK_PLAGUE_VECTOR | Plague Vector | routes and planets | quarantine, research |
-
+| SHK_COMMODITY_SQUEEZE | Commodity Squeeze | galactic market | reserves, rationing, imports |
+| SHK_CURRENCY_COLLAPSE | Currency Collapse | FX and macro | capital controls, reserve defense |
+| SHK_DELIVERY_FREEZE | Delivery Freeze | logistics and market | escorts, reroute, emergency convoy |
+| SHK_EXCHANGE_HALT | Exchange Halt | market governance | circuit breaker, alternate hub |
+| SHK_DEBT_PANIC | Debt Panic | macro and diplomacy | guarantee, restructure, bailout |
+| SHK_SANCTIONS_SHOCK | Sanctions Shock | diplomacy and market | negotiate, substitute, evade |

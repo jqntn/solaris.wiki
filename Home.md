@@ -33,7 +33,8 @@ The central promise is not "win the galaxy." The promise is "watch a civilizatio
 8. [Procedural Generation And AI](07-Procedural-Generation-And-AI)
 9. [UI UX](08-UI-UX)
 10. [V1 Content Catalogs](09-V1-Content-Catalogs)
-11. [Naming Branding IP Review](10-Naming-Branding-IP-Review)
+11. [Galactic Market](11-Galactic-Market)
+12. [Naming Branding IP Review](10-Naming-Branding-IP-Review)
 
 ## Product Shape
 
@@ -48,6 +49,7 @@ The central promise is not "win the galaxy." The promise is "watch a civilizatio
 | Supporting pressure | External shocks and player-authored ambitions |
 | Population model | Demographic cohorts |
 | Economy model | Regional flows plus trade-route logistics |
+| Market model | Real commodity exchange with physical delivery, empire currencies, OTC contracts, and no synthetic goods |
 | Combat model | Strategic automated battles |
 | Interface model | Galaxy map plus dashboards |
 | Content model | Data-driven modules, tags, schemas, and generator rules |
@@ -58,4 +60,3 @@ The central promise is not "win the galaxy." The promise is "watch a civilizatio
 This wiki is a design bible, not an engine implementation. It intentionally specifies data shapes, rule contracts, UI behavior, and test cases while leaving engine choice open.
 
 All public-facing names in this wiki are provisional until the naming and IP review is completed.
-

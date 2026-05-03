@@ -48,15 +48,19 @@ Trade routes are economic, diplomatic, and military objects.
 
 ## Market Behavior
 
-Solaris should not rely on a magic global market as the default solution. Markets exist through routes, treaties, institutions, and infrastructure.
+Solaris should not rely on a magic global market as the default solution. The full [Galactic Market](11-Galactic-Market) is a real resource exchange: every filled physical order must be backed by stored goods, and purchased goods must move through routes before they become usable in the buyer's regional stockpile.
 
 | Market type | Scope | Risk |
 |---|---|---|
-| local exchange | planet or region | limited variety |
-| route market | connected regions | piracy and tolls |
-| treaty market | partner civilizations | diplomatic leverage |
+| central exchange | recognized market participants | currency risk, delivery risk, manipulation |
+| local exchange | planet or region | limited variety and local capture |
+| route market | connected regions | piracy, tolls, blockades, freight shortages |
+| treaty market | partner civilizations | diplomatic leverage and sanctions |
+| OTC contract | direct bilateral agreement | secrecy, default, scandal, enforcement |
 | emergency market | crisis procurement | debt, corruption, legitimacy loss |
-| black market | illegal flow | crime and faction capture |
+| black market | illegal flow | crime, sanctions evasion, faction capture |
+
+The exchange may create prices, contracts, debt, risk, and delivery obligations. It may not create commodities.
 
 ## Progression Model
 
@@ -115,4 +119,3 @@ Scarcity should create political choices, not only production penalties.
 | trust | reform resistance, treaty failure, protest movements |
 | route capacity | regional inequality, piracy leverage, border disputes |
 | attention | ignored alerts, delayed interventions, automation pressure |
-

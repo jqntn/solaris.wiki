@@ -17,6 +17,7 @@ Authored content still matters. Designers author modules, tags, archetypes, acti
 | diplomacy | interests, claims, trust networks | AI identity, routes, borders |
 | shocks | disruptions and opportunities | pressure budget, neglected risks |
 | discoveries | anomalies, ruins, knowledge prompts | survey protocol, region tags |
+| market | orders, shortages, currency pressure, contracts | production, reserves, routes, diplomacy |
 
 ## Content Module Shape
 
@@ -80,6 +81,24 @@ AI civilizations use the same rules as the player.
 4. Select actions.
 5. Re-evaluate after strategic tick or major event.
 
+## AI Market Behavior
+
+AI civilizations use the [Galactic Market](11-Galactic-Market) as sovereign actors, not as omniscient arbitrage machines.
+
+| Behavior | Trigger | Player-facing explanation |
+|---|---|---|
+| build reserves | import dependence, war risk, unstable route | "Stockpiling before expected disruption" |
+| place standing procurement | recurring deficit or fleet buildup | "Buying to satisfy forecast demand" |
+| export surplus | reliable surplus and safe routes | "Selling regional excess" |
+| defend currency | falling confidence and available reserves | "Spending reserves to support convertibility" |
+| impose capital controls | reserve collapse, sanctions, currency attack | "Restricting exchange access to slow outflows" |
+| manipulate market | coercive, mercantile, or secretive personality | "Attempting to corner or distort supply" when detected |
+| use OTC | secrecy need, sanctions, strategic dependency | "Bypassing public exchange" when discovered |
+| seek host charter | high hosting score and diplomatic ambition | "Competing to host the exchange" |
+| crisis intervention | shortage, debt panic, delivery freeze | "Emergency rationing, reserve release, or auction" |
+
+AI market decisions must be traceable to real inventory, route access, currency state, diplomatic access, and risk tolerance.
+
 ## AI Personalities
 
 Personalities are weight sets derived from identity modules.
@@ -107,6 +126,7 @@ Design and QA builds must expose:
 - action candidates rejected and why;
 - resource bottlenecks;
 - war objective logic.
+- market orders, reserves, currency defense, and OTC exposure.
 
 ## Procedural Quality Tests
 
@@ -117,4 +137,3 @@ Design and QA builds must expose:
 | coherence | generated factions and shocks match current state |
 | agency | player has at least two viable responses to major pressure |
 | traceability | UI can explain generator-selected events |
-

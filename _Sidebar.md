@@ -10,6 +10,7 @@
   - [Planet Governance](03-Planet-Governance)
   - [Space Layer](04-Space-Layer)
   - [Economy And Progression](05-Economy-And-Progression)
+  - [Galactic Market](11-Galactic-Market)
 - Conflict And Society
   - [Politics Diplomacy Warfare](06-Politics-Diplomacy-Warfare)
   - [Procedural Generation And AI](07-Procedural-Generation-And-AI)
@@ -17,4 +18,3 @@
   - [UI UX](08-UI-UX)
 - Content
   - [V1 Content Catalogs](09-V1-Content-Catalogs)
-

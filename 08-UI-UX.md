@@ -18,6 +18,8 @@ The UI must reduce scale fatigue. It should help the player understand causality
 | Diplomacy dashboard | relations, treaties, claims, memories, proposals |
 | War room | objectives, doctrines, fleets, supply, predictions |
 | Agenda dashboard | research agendas, evidence, milestones, risks |
+| Market dashboard | order books, prices, volume, depth, fees, and delivery status |
+| FX dashboard | exchange rates, reserves, confidence, convertibility, and currency attacks |
 
 ## Map Overlays
 
@@ -31,6 +33,8 @@ The UI must reduce scale fatigue. It should help the player understand causality
 | diplomacy | trust networks, rivals, treaty zones |
 | military | fleet posture, war goals, chokepoints |
 | discovery | survey level, anomalies, unknown signals |
+| market logistics | purchased goods, delivery obligations, freight capacity, insurance |
+| currency risk | weak currencies, sanctions, capital controls, FX stress |
 
 ## Alert Rules
 
@@ -51,6 +55,8 @@ Alerts need:
 - dismiss and snooze controls;
 - automation eligibility;
 - "why now" explanation.
+
+Market alerts also need fee recipients, delivery terms, currency exposure, and physical stockpile status when relevant.
 
 ## Diagnosis Pattern
 
@@ -106,4 +112,24 @@ Automation is a contract with visible limits.
 | radical faction | player can see demand, supporters, leverage, and likely escalation |
 | war readiness | player can see supply, doctrine fit, and objective risk |
 | automation audit | player can see what automation changed and why |
+| market price spike | player can see demand, supply, inventory, route, currency, and manipulation causes |
+| failed delivery | player can see seller origin, route, carrier, risk owner, insurance, and recovery actions |
+| currency crisis | player can see reserves, debt, confidence, convertibility, sanctions, and policy levers |
 
+## Market UI
+
+The [Galactic Market](11-Galactic-Market) needs dedicated panels for:
+
+- commodity order books;
+- price history and traded volume;
+- market depth and bid-ask spread;
+- delivery obligations and goods in transit;
+- route exposure and freight shortage;
+- fee breakdown and recipients;
+- OTC contract registry and discovered covert contracts;
+- FX order books and reference rates;
+- currency reserves, debt, inflation pressure, and confidence;
+- exchange host candidacy and governance;
+- market crisis diagnostics.
+
+The player must be able to act at sovereign scale through standing orders, reserve policies, sanctions, tariffs, capital controls, emergency auctions, and convoy protection rather than manual day trading.
