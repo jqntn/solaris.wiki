@@ -4,6 +4,8 @@
 
 Solaris UI is a command interface for a grand-strategy simulation. It should feel calm, legible, and diagnostic rather than decorative. The player must always be able to answer what is happening, why it matters, and what action is available next.
 
+Primary UI inspirations are *X4: Foundations* and *Stellaris*: dense strategic information, direct command surfaces, clear map-to-panel relationships, and readable operational controls. Solaris should learn from their strengths without cloning their layouts, iconography, terminology, or visual identity.
+
 ## Visual System
 
 | Token | Rule |
@@ -32,6 +34,8 @@ Do not build marketing-style hero layouts for in-game UI. The first screen may u
 - Disabled actions remain visible when they teach the player what is unavailable, but they must explain the missing backend, prerequisite, or state.
 - Empty states should be polished and factual: what is absent, why it is absent, and what action remains valid.
 - Settings without persistence are session-only and must not imply saved preferences.
+- Destructive or session-ending actions use a shared confirmation dialog. Default focus goes to Cancel, and native commands are sent only after explicit confirmation.
+- Modal surfaces use the shared web UI classes and controller in `assets/web/ui.css` and `assets/web/ui.js`; individual pages provide only copy, IDs, and the confirmed action.
 
 ## State Language
 
@@ -45,4 +49,4 @@ Do not build marketing-style hero layouts for in-game UI. The first screen may u
 
 ## Main Menu Contract
 
-The main menu is the first command surface. It uses `assets/graphics/mainmenu.jpg`, Orbitron for `SOLARIS`, Titillium Web for all controls, and `assets/sounds/mainmenu.ogg` as menu-only music. New Game launches the current prototype scene. Continue, Load, persistent Settings, and save-dependent flows show empty or read-only states until their backends exist.
+The main menu is the first command surface. It uses `assets/graphics/mainmenu.jpg`, Orbitron for `SOLARIS`, Titillium Web for all controls, and `assets/sounds/mainmenu.ogg` as menu-only music. New Game launches the current prototype scene. Continue, Load, persistent Settings, and save-dependent flows show empty or read-only states until their backends exist. The main menu may expose explicit shortcut badges and Up/Down navigation for the primary menu list.
