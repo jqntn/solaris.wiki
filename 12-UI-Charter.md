@@ -49,4 +49,4 @@ Do not build marketing-style hero layouts for in-game UI. The first screen may u
 
 ## Main Menu Contract
 
-The main menu is the first command surface. It uses `assets/graphics/mainmenu.jpg`, Orbitron for `SOLARIS`, Titillium Web for all controls, and `assets/sounds/mainmenu.ogg` as menu-only music. New Game launches the current prototype scene. Continue, Load, persistent Settings, and save-dependent flows show empty or read-only states until their backends exist. The main menu may expose explicit shortcut badges and Up/Down navigation for the primary menu list.
+The main menu is the first command surface. It uses `assets/graphics/mainmenu.jpg`, Orbitron for `SOLARIS`, Titillium Web for all controls, and `assets/sounds/mainmenu.ogg` as menu-only music. New Game launches the current prototype scene. Continue, Load, persistent Settings, and save-dependent flows show empty or read-only states until their backends exist. The main menu may expose explicit shortcut badges and Up/Down navigation for the primary menu list. Its detail pane should keep a stable shell and row rhythm while changing content to match the focused menu item.
