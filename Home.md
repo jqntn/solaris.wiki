@@ -35,6 +35,7 @@ The central promise is not "win the galaxy." The promise is "watch a civilizatio
 10. [V1 Content Catalogs](09-V1-Content-Catalogs)
 11. [Galactic Market](11-Galactic-Market)
 12. [Naming Branding IP Review](10-Naming-Branding-IP-Review)
+13. [UI Charter](12-UI-Charter)
 
 ## Product Shape
 

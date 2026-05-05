@@ -16,5 +16,6 @@
   - [Procedural Generation And AI](07-Procedural-Generation-And-AI)
 - Presentation
   - [UI UX](08-UI-UX)
+  - [UI Charter](12-UI-Charter)
 - Content
   - [V1 Content Catalogs](09-V1-Content-Catalogs)
